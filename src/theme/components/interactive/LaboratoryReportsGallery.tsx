@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { useLocation, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useLocation, useStorefront } from '@shopevy/storefront-core/theme'
 import { reportFromQuery, reports } from '../labReports'
 import { reportPicture } from '../themeMedia'
 import { LaboratoryReportCard } from './LaboratoryReportCard'

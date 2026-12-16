@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, type KeyboardEvent } from 'react'
-import { Select, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Select, useStorefront } from '@shopevy/storefront-core/theme'
 import { activeCount, type ShopFilters, type SortChoice } from '../shopFilters'
 import type { Catalogue } from './shopCatalogue'
 import { ProductFilterPanel } from './ShopFilterPanel'

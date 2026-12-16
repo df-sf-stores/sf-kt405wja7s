@@ -1,4 +1,4 @@
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 import { AboutPicture, SectionHead, Sprig } from './AboutArt'
 import styles from '../../styles/aboutpage.module.css'
 

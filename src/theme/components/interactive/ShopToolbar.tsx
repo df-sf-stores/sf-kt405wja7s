@@ -1,7 +1,7 @@
 'use client'
 
 import { forwardRef } from 'react'
-import { Select, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Select, useStorefront } from '@shopevy/storefront-core/theme'
 import { formatAmount, noFilters, sortChoices, type ShopFilters, type SortChoice, type StockChoice } from '../shopFilters'
 import type { Catalogue } from './shopCatalogue'
 import styles from '../../styles/shopall.module.css'

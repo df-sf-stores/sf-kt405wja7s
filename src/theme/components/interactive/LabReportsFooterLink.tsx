@@ -1,7 +1,7 @@
 'use client'
 
 import type { ReactNode } from 'react'
-import { Link, useLocation } from '@dripfunnel/storefront-core/theme'
+import { Link, useLocation } from '@shopevy/storefront-core/theme'
 import { isReportsPath } from '../labReports'
 
 /** The footer's link to the Laboratory Test Reports page, marked as the current page while the shopper is on it. */

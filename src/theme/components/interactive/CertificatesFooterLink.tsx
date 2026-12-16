@@ -1,7 +1,7 @@
 'use client'
 
 import type { ReactNode } from 'react'
-import { Link, useLocation } from '@dripfunnel/storefront-core/theme'
+import { Link, useLocation } from '@shopevy/storefront-core/theme'
 import { isCertificatesPath } from '../certificates'
 
 /** The footer's link to the Certificates & Registrations page, marked as the current page while the shopper is on it. */

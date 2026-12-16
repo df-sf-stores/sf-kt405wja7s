@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useHead, useMediaQuery, useStorefront, type Listing } from '@dripfunnel/storefront-core/theme'
+import { Link, useHead, useMediaQuery, useStorefront, type Listing } from '@shopevy/storefront-core/theme'
 import { Notice } from '../Notice'
 import { CollectionHeader } from '../shopall/CollectionHeader'
 import { activeCount, applyFilters, noFilters, sortItems, type ShopFilters, type SortChoice } from '../shopFilters'

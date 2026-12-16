@@ -1,4 +1,4 @@
-import { MerchantImage, ThemeImage } from '@dripfunnel/storefront-core/theme'
+import { MerchantImage, ThemeImage } from '@shopevy/storefront-core/theme'
 import { uploaded } from './assets'
 import type { CertificateKey } from './certificates'
 import type { ReportKey } from './labReports'

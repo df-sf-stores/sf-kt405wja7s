@@ -1,6 +1,6 @@
 'use client'
 
-import { Image, Link, Price, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, Price, useStorefront } from '@shopevy/storefront-core/theme'
 import type { CatalogueItem } from './shopCatalogue'
 import { WishlistHeart } from './WishlistHeart'
 import styles from '../../styles/shopall.module.css'

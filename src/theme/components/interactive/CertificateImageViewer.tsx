@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react'
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import { fileOf } from '../certificates'
 import { Picture, type ViewerPicture } from '../themeMedia'
 import styles from '../../styles/certificates.module.css'

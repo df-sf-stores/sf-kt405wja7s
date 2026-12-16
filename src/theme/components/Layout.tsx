@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentBanner, Link, PreviewBanner, ThemeImage, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { ConsentBanner, Link, PreviewBanner, ThemeImage, useStorefront } from '@shopevy/storefront-core/theme'
 import { BrandLockup } from './BrandLockup'
 import { CertificatesFooterLink } from './interactive/CertificatesFooterLink'
 import { LabReportsFooterLink } from './interactive/LabReportsFooterLink'

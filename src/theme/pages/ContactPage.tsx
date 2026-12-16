@@ -1,4 +1,4 @@
-import { useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import { ContactForm } from '../components/interactive/ContactForm'
 import styles from '../styles/contact.module.css'

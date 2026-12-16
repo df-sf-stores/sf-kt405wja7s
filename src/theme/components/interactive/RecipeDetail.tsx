@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, useState, type KeyboardEvent } from 'react'
-import { Link, useStorefront, type ProductCard } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront, type ProductCard } from '@shopevy/storefront-core/theme'
 import { MethodIcon, TeaPicture } from '../herbalrecipes/HerbalRecipesSections'
 import { isIced, linesOf, methods, recipeAnchor, type MethodKey, type TeaKey } from '../herbalRecipes'
 import styles from '../../styles/herbalrecipes.module.css'

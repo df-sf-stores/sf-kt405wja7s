@@ -1,4 +1,4 @@
-import { useCollections, useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useCollections, useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import { AboutPicture } from '../components/about/AboutArt'
 import { AboutClosingBanner, BrandValues, FounderContact, HerbalInfusionCollection } from '../components/about/AboutCollection'

@@ -1,7 +1,7 @@
 'use client'
 
 import type { ReactNode } from 'react'
-import { Link, useLocation } from '@dripfunnel/storefront-core/theme'
+import { Link, useLocation } from '@shopevy/storefront-core/theme'
 
 /** The footer's link to the Herbal Tea Recipes page, marked as the current page while the shopper is on it. */
 export const RecipesFooterLink = ({ className, currentClassName, children }: { className?: string; currentClassName?: string; children: ReactNode }) => {

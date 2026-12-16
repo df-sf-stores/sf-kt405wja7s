@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
-import { useCollections, useListing, useProducts, type CollectionCard, type Listing, type ProductCard } from '@dripfunnel/storefront-core/theme'
+import { useCollections, useListing, useProducts, type CollectionCard, type Listing, type ProductCard } from '@shopevy/storefront-core/theme'
 
 /** A product of the Shop All page with what its filters need: the collections it's in and its price as a number. */
 export type CatalogueItem = {

@@ -1,4 +1,4 @@
-import { useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import { LaboratoryReportsGallery } from '../components/interactive/LaboratoryReportsGallery'
 import { LaboratoryReportsCTA, LaboratoryReportsHero, LaboratoryReportsIntro } from '../components/labreports/LaboratoryReportsSections'

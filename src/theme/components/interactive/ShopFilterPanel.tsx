@@ -1,7 +1,7 @@
 'use client'
 
 import type { ReactNode } from 'react'
-import { Checkbox, TextField, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Checkbox, TextField, useStorefront } from '@shopevy/storefront-core/theme'
 import { activeCount, collectionCounts, formatAmount, stockChoices, stockCounts, type ShopFilters, type StockChoice } from '../shopFilters'
 import { PriceRangeSlider } from './PriceRangeSlider'
 import type { Catalogue } from './shopCatalogue'

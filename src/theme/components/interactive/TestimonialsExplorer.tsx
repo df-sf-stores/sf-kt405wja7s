@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { useLocation, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useLocation, useStorefront } from '@shopevy/storefront-core/theme'
 import { featured, filterProducts, longAfter, paragraphsOf, productFromQuery, testimonials, type Language, type ProductKey, type Testimonial } from '../testimonials'
 import styles from '../../styles/testimonials.module.css'
 

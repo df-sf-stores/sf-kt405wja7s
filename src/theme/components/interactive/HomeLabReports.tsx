@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, useState } from 'react'
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import { reports, type ReportKey } from '../labReports'
 import { Picture, reportPicture, type ViewerPicture } from '../themeMedia'

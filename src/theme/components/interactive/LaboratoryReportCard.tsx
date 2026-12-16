@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef } from 'react'
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 import type { ReportKey } from '../labReports'
 import { Picture, type ViewerPicture } from '../themeMedia'
 import styles from '../../styles/labreports.module.css'

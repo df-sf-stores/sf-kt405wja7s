@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, useState } from 'react'
-import { useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { certificates } from '../certificates'
 import { certificatePicture } from '../themeMedia'
 import { CertificateCard } from './CertificateCard'

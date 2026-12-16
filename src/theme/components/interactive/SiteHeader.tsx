@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
-import { Link, navigate, SearchField, useCart, useLocation, useStorefront, useWishlist } from '@dripfunnel/storefront-core/theme'
+import { Link, navigate, SearchField, useCart, useLocation, useStorefront, useWishlist } from '@shopevy/storefront-core/theme'
 import { BrandLockup } from '../BrandLockup'
 import styles from '../../styles/site.module.css'
 

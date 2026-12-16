@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, useState } from 'react'
-import { Form, PhoneField, SubmitButton, TextField, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Form, PhoneField, SubmitButton, TextField, useStorefront } from '@shopevy/storefront-core/theme'
 import { emptyDraft, fields, messageMax, problemOf, sendContactMessage, type ContactDraft, type ContactField, type ContactProblem, type SendResult } from '../contactForm'
 import styles from '../../styles/contact.module.css'
 

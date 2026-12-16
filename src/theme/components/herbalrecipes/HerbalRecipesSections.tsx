@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Image, Link, useStorefront, type ProductCard } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, useStorefront, type ProductCard } from '@shopevy/storefront-core/theme'
 import { methods, productHrefOf, recipeAnchor, recipeForProduct, teas, type MethodKey, type TeaKey } from '../herbalRecipes'
 import styles from '../../styles/herbalrecipes.module.css'
 

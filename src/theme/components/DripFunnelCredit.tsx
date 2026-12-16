@@ -1,4 +1,4 @@
-import { Link, ThemeImage, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, ThemeImage, useStorefront } from '@shopevy/storefront-core/theme'
 import styles from '../styles/site.module.css'
 
 /** The logo file's own shape (845 × 143), so the box keeps it and nothing is cropped. */

@@ -1,4 +1,4 @@
-import { useHead, useProductCards, useStorefront, type ProductCard } from '@dripfunnel/storefront-core/theme'
+import { useHead, useProductCards, useStorefront, type ProductCard } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import { productHrefOf, productSlugs, teas, type TeaKey } from '../components/herbalRecipes'
 import { HerbalRecipesHero, RecipeCollection, RecipeIntroduction, RestaurantRecipesLink } from '../components/herbalrecipes/HerbalRecipesSections'

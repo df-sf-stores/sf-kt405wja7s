@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Image, MerchantImage, useStorefront, type Photo } from '@dripfunnel/storefront-core/theme'
+import { Image, MerchantImage, useStorefront, type Photo } from '@shopevy/storefront-core/theme'
 import { uploaded } from '../assets'
 import styles from '../../styles/aboutpage.module.css'
 

@@ -1,4 +1,4 @@
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import { CertificateIcon } from '../CertificateIcon'
 import { Ornament } from '../Ornament'
 import { highlights } from '../certificates'

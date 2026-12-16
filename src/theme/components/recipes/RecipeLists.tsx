@@ -1,4 +1,4 @@
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 import { SectionHead, type TeaPhotos } from './RecipeArt'
 import { RecipeCard } from './RecipeCard'
 import { coldRecipes, hotRecipes } from './recipes'

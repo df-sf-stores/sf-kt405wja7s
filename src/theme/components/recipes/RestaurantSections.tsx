@@ -1,4 +1,4 @@
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import { ReasonIcon, RecipePicture, SectionHead, Sprig, TemperatureIcon, type TeaPhotos } from './RecipeArt'
 import { reasons, servings } from './recipes'
 import styles from '../../styles/recipes.module.css'

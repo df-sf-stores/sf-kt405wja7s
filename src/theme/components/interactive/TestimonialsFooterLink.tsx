@@ -1,7 +1,7 @@
 'use client'
 
 import type { ReactNode } from 'react'
-import { Link, useLocation } from '@dripfunnel/storefront-core/theme'
+import { Link, useLocation } from '@shopevy/storefront-core/theme'
 import { isTestimonialsPath } from '../testimonials'
 
 /** The footer's link to the Customer Testimonials page, marked as the current page while the shopper is on it. */

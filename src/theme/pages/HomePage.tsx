@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Image, Link, useCollections, useProducts, useStorefront, type CollectionCard } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, useCollections, useProducts, useStorefront, type CollectionCard } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import { BrandMark, Sprig } from '../components/BrandMark'
 import { TeaCard } from '../components/TeaCard'

@@ -1,4 +1,4 @@
-import { StoreLogo, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { StoreLogo, useStorefront } from '@shopevy/storefront-core/theme'
 import { BrandMark } from './BrandMark'
 import styles from '../styles/site.module.css'
 

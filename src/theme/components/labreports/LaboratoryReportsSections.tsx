@@ -1,4 +1,4 @@
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import { reportForProduct, reportsPath } from '../labReports'
 import styles from '../../styles/labreports.module.css'
 

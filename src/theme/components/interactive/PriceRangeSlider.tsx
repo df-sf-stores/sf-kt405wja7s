@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
-import { TextField, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { TextField, useStorefront } from '@shopevy/storefront-core/theme'
 import { formatAmount } from '../shopFilters'
 import styles from '../../styles/shopall.module.css'
 

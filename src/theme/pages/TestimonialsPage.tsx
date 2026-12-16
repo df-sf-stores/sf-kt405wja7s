@@ -1,4 +1,4 @@
-import { useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import { TestimonialsExplorer } from '../components/interactive/TestimonialsExplorer'
 import { TestimonialsCTA, TestimonialsDisclaimer, TestimonialsHero } from '../components/testimonials/TestimonialsSections'

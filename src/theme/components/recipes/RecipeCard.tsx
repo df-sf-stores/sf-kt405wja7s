@@ -1,4 +1,4 @@
-import { useStorefront, type Photo } from '@dripfunnel/storefront-core/theme'
+import { useStorefront, type Photo } from '@shopevy/storefront-core/theme'
 import { RecipePicture, TemperatureIcon } from './RecipeArt'
 import { linesOf, type Recipe } from './recipes'
 import styles from '../../styles/recipes.module.css'

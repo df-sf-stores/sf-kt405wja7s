@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Image, Link, useProducts, useStorefront, type ProductCard } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, useProducts, useStorefront, type ProductCard } from '@shopevy/storefront-core/theme'
 import { SectionHead, Sprig } from './AboutArt'
 import styles from '../../styles/aboutpage.module.css'
 

@@ -1,4 +1,4 @@
-import { Breadcrumbs, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Breadcrumbs, useStorefront } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/shopall.module.css'
 
 /** Home / Shop All, the page's one h1 and its lead, and how many products the filters show (null while they load). */
